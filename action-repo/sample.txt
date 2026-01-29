@@ -1,2 +1,0 @@
-This is a sample file for testing webhook events.
-You can modify this file and push changes to trigger webhook events.
